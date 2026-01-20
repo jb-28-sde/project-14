@@ -1,8 +1,8 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import Home from "./screens/Home";
-import RestaurantDetails from "./screens/RestaurantDetails";
-import Cart from "./screens/Cart";
+import Home from "./Screens/Home";
+import RestaurantDetails from "./Screens/RestaurantDetails";
+import Cart from "./Screens/Cart";
 
 const App = () => {
   return (
